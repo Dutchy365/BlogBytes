@@ -7,7 +7,7 @@ tags:
   - Power Platform
   - Power Automate
   - AI
-thumbnail: /images/20261012FrenchSummit/00FrenchSummit.png
+thumbnail: /images/20261210FrenchSummit/00FrenchSummit.png
 preview: /00FrenchSummit.png
 images: 
 - /00FrenchSummit.png
@@ -75,9 +75,9 @@ So why don't we recommend it?
 
 **It works. But you don't want to be the one explaining why production changed.**
 
-<video width="640" height="360" controls>
-  <source src="/images/20261210PowerPlatformFrenchSummit/demo1.mp4" type="video/mp4">
-</video>
+
+![demo 1](/images/20261210PowerPlatformFrenchSummit/demo1.gif)
+
 
 ## Demo 2: Agentic AI with MCP 🤖
 
