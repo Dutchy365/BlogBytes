@@ -7,7 +7,7 @@ tags:
   - Power Platform
   - Power Automate
   - AI
-thumbnail: /images/20261210FrenchSummit/00FrenchSummit.png
+thumbnail: /images/20261210PowerPlatformFrenchSummit/00FrenchSummit.png
 preview: /00FrenchSummit.png
 images: 
 - /00FrenchSummit.png
