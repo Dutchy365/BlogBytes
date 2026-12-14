@@ -170,3 +170,4 @@ But the responsibility doesn't move. **Let AI build. You decide, you test, and y
 * Mollick, E. (2023, September 16). Centaurs and cyborgs on the jagged frontier. One Useful Thing. https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged
 * Do humans still need to read AI-generated code? (n.d.). https://vld-bc.com/blog/do-humans-still-need-to-read-ai-generated-code
 * Sarahcritchley. (n.d.). Develop Copilot Studio Agents with the CLI (Preview). Microsoft Learn. https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/agents/cli/?view=o365-worldwide
+* Slides ![Slides](/images/20261210PowerPlatformFrenchSummit/Beyond-the-Canvas_PPFS2026.pdf)
